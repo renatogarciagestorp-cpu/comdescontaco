@@ -9,14 +9,9 @@
   "checklist-bf",
   "contagem-bf-2",
   "contagem-bf-3",
-  "por-que-telegram"
+  "por-que-telegram",
+  "avaliacoes"
  ],
- "fila": {
-  "id": "avaliacoes",
-  "arquivo": "conteudo_avaliacoes_20261128.jpg",
-  "story": "conteudo_avaliacoes_20261128_story.jpg",
-  "video": "conteudo_avaliacoes_20261128.mp4",
-  "legenda": "⭐ Nota alta nem sempre conta a história toda.\n\nAntes de comprar, faça estas 4 checagens 👆 É o mesmo filtro que usamos pra escolher as ofertas daqui.\n\n#avaliações #dicas #comprasonline #achadinhos #comdescontaco"
- },
- "ultimo_dia": "2026-11-27"
+ "fila": null,
+ "ultimo_dia": "2026-11-28"
 }
