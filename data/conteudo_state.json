@@ -12,6 +12,12 @@
   "por-que-telegram",
   "avaliacoes"
  ],
- "fila": null,
+ "fila": {
+  "id": "frete-gratis",
+  "arquivo": "conteudo_frete-gratis_20261129.jpg",
+  "story": "conteudo_frete-gratis_20261129_story.jpg",
+  "video": "conteudo_frete-gratis_20261129.mp4",
+  "legenda": "🚚 Frete caro estraga qualquer promoção.\n\nSalve estas dicas 📌 e confira as campanhas de frete grátis no nosso Telegram (link na bio).\n\n#fretegratis #cupom #dicas #economia #comprasonline #comdescontaco"
+ },
  "ultimo_dia": "2026-11-28"
 }
