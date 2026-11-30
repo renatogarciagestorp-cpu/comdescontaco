@@ -13,6 +13,12 @@
   "avaliacoes",
   "frete-gratis"
  ],
- "fila": null,
+ "fila": {
+  "id": "dezembro",
+  "arquivo": "conteudo_dezembro_20261130.jpg",
+  "story": "conteudo_dezembro_20261130_story.jpg",
+  "video": "conteudo_dezembro_20261130.mp4",
+  "legenda": "📅 Perdeu alguma oferta na Black Friday? Calma, ainda vem muita promoção por aí.\n\nSalve o calendário 📌 e acompanhe tudo no nosso Telegram (link na bio).\n\n#promoção #natal #1212 #cybermonday #calendario #comdescontaco"
+ },
  "ultimo_dia": "2026-11-29"
 }
