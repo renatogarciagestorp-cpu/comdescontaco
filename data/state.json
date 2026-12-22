@@ -87,7 +87,7 @@
   "22598401117": 1796502672.1919014,
   "23394535462": 1797634977.8547053,
   "22399507583": 1797516102.2495449,
-  "18199529292": 1797271340.3376052,
+  "18199529292": 1797910282.177861,
   "19497608994": 1796704318.6298163,
   "44162911290": 1797429693.3861513,
   "58220139713": 1797427957.8113005,
@@ -99,7 +99,6 @@
   "8514428979": 1797562918.111733
  },
  "campanhas": {
-  "https://s.shopee.com.br/80EQZzSfAn": 1795318228.8386228,
   "https://s.shopee.com.br/1qdnfRRntC": 1795341630.1978393,
   "https://s.shopee.com.br/4LL94opgjY": 1795365029.6073596,
   "https://s.shopee.com.br/AUvmqvqTFh": 1795388426.7716048,
@@ -215,25 +214,10 @@
  "ultima_campanha": 1797890454.6742318,
  "instagram": {
   "dia": "2026-12-22",
-  "qtd": 0
+  "qtd": 1
  },
  "telegram_offset": 778165337,
  "titulos": {
-  "kit body splash": 1797471080.2655463,
-  "kit máquina para": 1797490871.0120008,
-  "20 50 unidades": 1797516102.2495492,
-  "romantic crown copo": 1797534119.8157115,
-  "ventilador de teto": 1797553887.0172105,
-  "t900 ultra smartwatch": 1797557501.8861103,
-  "fone de ouvido": 1797562918.111736,
-  "uporte universal de": 1797566478.893459,
-  "almofada de sucção": 1797593502.3989341,
-  "papai noel subindo": 1797598889.0352876,
-  "expositor de perfumes": 1797600667.650326,
-  "capa de telefone": 1797602528.3139536,
-  "cabo carregador usb": 1797634914.0203092,
-  "carregador turbo 45w": 1797634977.8547094,
-  "escova de limpeza": 1797642085.1932101,
   "kit 12 marmitas": 1797652858.100019,
   "palmilha ortopédica 4d": 1797656497.18047,
   "conjunto de mini": 1797665456.500226,
@@ -245,6 +229,7 @@
   "panela de arroz": 1797696192.318099,
   "kit 4 pincéis": 1797697916.8894525,
   "lápis de sobrancelha": 1797697979.5314631,
-  "carregador 50w turbo": 1797723105.3945904
+  "carregador 50w turbo": 1797723105.3945904,
+  "buba luminária led": 1797910282.1778636
  }
 }
