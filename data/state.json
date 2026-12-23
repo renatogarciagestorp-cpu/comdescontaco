@@ -94,7 +94,8 @@
   "21399839116": 1796963453.2025588,
   "58269002597": 1797228064.7939746,
   "58256624715": 1797417083.6761587,
-  "8514428979": 1797562918.111733
+  "8514428979": 1797562918.111733,
+  "23297548342": 1798029135.65155
  },
  "campanhas": {
   "https://s.shopee.com.br/AKcNwycal4": 1795458629.321193,
@@ -207,16 +208,18 @@
   "https://s.shopee.com.br/BWLZBemWq": 1797935455.663424,
   "https://s.shopee.com.br/115SzU0kmQ": 1797958838.7746358,
   "https://s.shopee.com.br/8fUuYLitxj": 1797982232.8473732,
-  "https://s.shopee.com.br/907lNkNu4E": 1798005635.7394834
+  "https://s.shopee.com.br/907lNkNu4E": 1798005635.7394834,
+  "https://s.shopee.com.br/qm45Wdaul": 1798029039.4355757
  },
- "ultima_campanha": 1798005635.7395163,
+ "ultima_campanha": 1798029039.4356055,
  "instagram": {
   "dia": "2026-12-23",
-  "qtd": 0
+  "qtd": 1
  },
  "telegram_offset": 778165337,
  "titulos": {
   "buba luminária led": 1797910282.1778636,
-  "kit 2 body": 1797989460.5382879
+  "kit 2 body": 1797989460.5382879,
+  "haste eixo suporte": 1798029135.6515536
  }
 }
